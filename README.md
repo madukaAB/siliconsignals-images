@@ -1,2 +1,1 @@
-# siliconsignals-images
-Images for Silicon &amp; Signals Threads/X posts
+Images used in Silicon & Signals posts on Threads and X.
